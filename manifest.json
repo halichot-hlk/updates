@@ -1,19 +1,19 @@
 {
- "version": "0.2.28",
- "package": "halichot-0.2.28.zip",
+ "version": "0.2.29",
+ "package": "halichot-0.2.29.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.28/halichot-0.2.28.zip.part01",
-   "sha256": "ae84e676ed6f271989ee8f36f16711652b39e29b3f1744e6df9fe2b699408c80"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.29/halichot-0.2.29.zip.part01",
+   "sha256": "2529fcdd880bafd34cf296fa8ddfbc452736351b1cdb7faf8e1854ade919db55"
   }
  ],
- "sha256": "ae84e676ed6f271989ee8f36f16711652b39e29b3f1744e6df9fe2b699408c80",
+ "sha256": "2529fcdd880bafd34cf296fa8ddfbc452736351b1cdb7faf8e1854ade919db55",
  "targets": [
   "*"
  ],
- "notes": "טופס מורה: שמירה וביטול בראש הטופס, במקום כפתור העריכה. השדה 'מגמות' הוסר מהטופס (המגמות נשמרות כמו שהן)",
+ "notes": "מגמה מעמודת 'קבוצת למידה' (וכשריקה – מטבלת המורות). כיתה בכל כתיב (יג' / י״ג / יג יד, ו = יד, ה = יג). יחידות לפי משעה–עד שעה: 45 דק' עד 14:00, 40 אחר כך ובשישי, עיגול למטה – וכרטיס 'אישור עיגול' עם בחירה מרובה. יום הקלטה בלי נסיעה. ימי חופש בתשלום (בחירות). קבלות – קודים וחברה משלהן. תוספת 660 לפי תעריף למורה. שורה בלי כיתה – הסעיף של שאר השורות. תאריך אחרי ה-20 נקלט עם סימון",
  "auto": true,
- "published": "2026-11-25 10:22",
+ "published": "2026-11-29 14:15",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
