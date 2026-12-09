@@ -1,19 +1,19 @@
 {
- "version": "0.2.30",
- "package": "halichot-0.2.30.zip",
+ "version": "0.2.31",
+ "package": "halichot-0.2.31.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.30/halichot-0.2.30.zip.part01",
-   "sha256": "e8346309bd7af6efbe41129883ea024ff6c3a0a87ebe74815b0e1ac92b0aa571"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.31/halichot-0.2.31.zip.part01",
+   "sha256": "a898e03ace4a9a95ec6a15400b8a19184c21057633463610389a51a057628b44"
   }
  ],
- "sha256": "e8346309bd7af6efbe41129883ea024ff6c3a0a87ebe74815b0e1ac92b0aa571",
+ "sha256": "a898e03ace4a9a95ec6a15400b8a19184c21057633463610389a51a057628b44",
  "targets": [
   "*"
  ],
- "notes": "גיליון 'אוקטובר-נובמבר' נקלט כנובמבר. שורות אירוע (בחירות, טיול) לא נקלטות כשיעור. המקצוע לא נכנס להערות. יחידות שליליות = היעדרות. מחנכת: בלי נסיעות, היעדרות 126, מ״מ 122, חריגים לאישור. מחלה: בתקן 126, מרצה 555 לאישור. איחור: בתקן 126, מרצה – יורד מהשיעור. סעיף קבוע למורה. מדפית הוראה – סעיף לפי יום. קוד נסיעות מיוחד (584). בטלה אחת ליום עם בקרה. מ״מ בפרטים",
+ "notes": "הקובץ החודשי למורה: אופן עבודה 'פרונטלי' כברירת מחדל, בלי עמודת שעת בטלה (הבטלה אוטומטית), שורת הסבר קצרה, וכיתה יג / יד / יג ויד. קובץ הדוגמה לייבוא מורות: ת״ז לפני השם",
  "auto": true,
- "published": "2026-12-07 11:40",
+ "published": "2026-12-09 10:40",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
