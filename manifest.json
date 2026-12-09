@@ -1,19 +1,19 @@
 {
- "version": "0.2.32",
- "package": "halichot-0.2.32.zip",
+ "version": "0.2.33",
+ "package": "halichot-0.2.33.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.32/halichot-0.2.32.zip.part01",
-   "sha256": "e5a43397291a92cb9d35974b519092799fe0676a21847d1f8f81ff306f1a8301"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.33/halichot-0.2.33.zip.part01",
+   "sha256": "61a4c562e13d1f4cf24a1892d95524d87a264b137c09df43ea36be219bb366bf"
   }
  ],
- "sha256": "e5a43397291a92cb9d35974b519092799fe0676a21847d1f8f81ff306f1a8301",
+ "sha256": "61a4c562e13d1f4cf24a1892d95524d87a264b137c09df43ea36be219bb366bf",
  "targets": [
   "*"
  ],
- "notes": "שליחה ותזכורת: אפשר לבחור למי – כל המורות, לפי מגמה, או מורות מסוימות. שליחת ניסיון: אפשר לבחור מורה ולשלוח את הקובץ האמיתי שלה אליי (וגם אליה). בקובץ החודשי: למורה עם מגמה אחת המגמה כבר כתובה; עם כמה מגמות – רשימה נפתחת",
+ "notes": "שליחה, תזכורת וניסיון: בוחרים מורות מרשימה (חיפוש, מגמה, סימון הכל) ומאשרים בחלון שמראה בדיוק למי יישלח. ניסיון: הקובץ של מורה (נשמר אצלה) או קובץ כללי (לא נשמר). קליטה מהמייל: כל דיווח שלא נקלט מאז השליחה, גם בלי התג בנושא. כיתה: רק יג או יד (יג ויד בקובץ של מורה – לפצל)",
  "auto": true,
- "published": "2026-12-09 11:15",
+ "published": "2026-12-09 12:22",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
