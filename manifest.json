@@ -1,19 +1,19 @@
 {
- "version": "0.2.33",
- "package": "halichot-0.2.33.zip",
+ "version": "0.2.34",
+ "package": "halichot-0.2.34.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.33/halichot-0.2.33.zip.part01",
-   "sha256": "61a4c562e13d1f4cf24a1892d95524d87a264b137c09df43ea36be219bb366bf"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.34/halichot-0.2.34.zip.part01",
+   "sha256": "9b0dd069dfcf72f384d959e25e69de8f50f25d6968210e1ec871bd5aa9bda94e"
   }
  ],
- "sha256": "61a4c562e13d1f4cf24a1892d95524d87a264b137c09df43ea36be219bb366bf",
+ "sha256": "9b0dd069dfcf72f384d959e25e69de8f50f25d6968210e1ec871bd5aa9bda94e",
  "targets": [
   "*"
  ],
- "notes": "שליחה, תזכורת וניסיון: בוחרים מורות מרשימה (חיפוש, מגמה, סימון הכל) ומאשרים בחלון שמראה בדיוק למי יישלח. ניסיון: הקובץ של מורה (נשמר אצלה) או קובץ כללי (לא נשמר). קליטה מהמייל: כל דיווח שלא נקלט מאז השליחה, גם בלי התג בנושא. כיתה: רק יג או יד (יג ויד בקובץ של מורה – לפצל)",
+ "notes": "תיקון: שליחה וקליטה במייל נכשלו לפעמים בהודעה ש-Outlook לא מותקן או לא מחובר, גם כשהוא פתוח ועובד – תוקן. כשמייל נשאר תקוע בדואר היוצא של Outlook – מופיעה אזהרה. מורות: לחיצה על העיפרון פותחת לעריכה רק את השדה הזה; סימון כמה מורות ועדכון שדה אחד לכולן (בתקן, שעת בטלה, מחנכת ועוד)",
  "auto": true,
- "published": "2026-12-09 12:22",
+ "published": "2026-12-09 15:11",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
