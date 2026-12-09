@@ -1,19 +1,19 @@
 {
- "version": "0.2.31",
- "package": "halichot-0.2.31.zip",
+ "version": "0.2.32",
+ "package": "halichot-0.2.32.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.31/halichot-0.2.31.zip.part01",
-   "sha256": "a898e03ace4a9a95ec6a15400b8a19184c21057633463610389a51a057628b44"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.32/halichot-0.2.32.zip.part01",
+   "sha256": "e5a43397291a92cb9d35974b519092799fe0676a21847d1f8f81ff306f1a8301"
   }
  ],
- "sha256": "a898e03ace4a9a95ec6a15400b8a19184c21057633463610389a51a057628b44",
+ "sha256": "e5a43397291a92cb9d35974b519092799fe0676a21847d1f8f81ff306f1a8301",
  "targets": [
   "*"
  ],
- "notes": "הקובץ החודשי למורה: אופן עבודה 'פרונטלי' כברירת מחדל, בלי עמודת שעת בטלה (הבטלה אוטומטית), שורת הסבר קצרה, וכיתה יג / יד / יג ויד. קובץ הדוגמה לייבוא מורות: ת״ז לפני השם",
+ "notes": "שליחה ותזכורת: אפשר לבחור למי – כל המורות, לפי מגמה, או מורות מסוימות. שליחת ניסיון: אפשר לבחור מורה ולשלוח את הקובץ האמיתי שלה אליי (וגם אליה). בקובץ החודשי: למורה עם מגמה אחת המגמה כבר כתובה; עם כמה מגמות – רשימה נפתחת",
  "auto": true,
- "published": "2026-12-09 10:40",
+ "published": "2026-12-09 11:15",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
