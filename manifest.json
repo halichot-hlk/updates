@@ -1,19 +1,19 @@
 {
- "version": "0.2.35",
- "package": "halichot-0.2.35.zip",
+ "version": "0.2.36",
+ "package": "halichot-0.2.36.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.35/halichot-0.2.35.zip.part01",
-   "sha256": "3b724fbc269aa974800a20731fe3e541e02bf056152e80e209a7f8ff87b26a8e"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.36/halichot-0.2.36.zip.part01",
+   "sha256": "d68188a6b418054c77376b4576aa4c3f36c4d0f6944cb4d6c45d479c576cf994"
   }
  ],
- "sha256": "3b724fbc269aa974800a20731fe3e541e02bf056152e80e209a7f8ff87b26a8e",
+ "sha256": "d68188a6b418054c77376b4576aa4c3f36c4d0f6944cb4d6c45d479c576cf994",
  "targets": [
   "*"
  ],
- "notes": "תיקון: לחיצה כפולה על שליחה (או ניסיון / קליטה) שלחה פעמיים – עכשיו הכפתור ננעל אחרי הלחיצה הראשונה, ובקשה שנייה בזמן שהראשונה רצה לא מבוצעת",
+ "notes": "חדש: אישור מרכזות – בוחרים מרכזת לכל מגמה (מגמות וסעיפים), הדיווחים של המורות נשלחים אליה לבדיקה (קובייה 3 'בקרה ותיקון', כפתור 'למרכזות'), ונכנסים לשכר רק אחרי שסימנה ✔. חלון 'מצב המרכזות' עם שליחה ותזכורת לכל מרכזת, וסימון 'אצל המרכזת' ברשימת המורות. גם: עריכה מרוכזת של כמה מורות יחד, והעיפרון פותח רק את השדה שלו",
  "auto": true,
- "published": "2026-12-10 10:28",
+ "published": "2026-12-10 14:19",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
