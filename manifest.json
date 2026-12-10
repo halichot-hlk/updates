@@ -1,19 +1,19 @@
 {
- "version": "0.2.36",
- "package": "halichot-0.2.36.zip",
+ "version": "0.2.37",
+ "package": "halichot-0.2.37.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.36/halichot-0.2.36.zip.part01",
-   "sha256": "d68188a6b418054c77376b4576aa4c3f36c4d0f6944cb4d6c45d479c576cf994"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.37/halichot-0.2.37.zip.part01",
+   "sha256": "a70b0f3fba8adda89c9a8b5e9052e457614bb2b1688223bb882f598009a221fc"
   }
  ],
- "sha256": "d68188a6b418054c77376b4576aa4c3f36c4d0f6944cb4d6c45d479c576cf994",
+ "sha256": "a70b0f3fba8adda89c9a8b5e9052e457614bb2b1688223bb882f598009a221fc",
  "targets": [
   "*"
  ],
- "notes": "חדש: אישור מרכזות – בוחרים מרכזת לכל מגמה (מגמות וסעיפים), הדיווחים של המורות נשלחים אליה לבדיקה (קובייה 3 'בקרה ותיקון', כפתור 'למרכזות'), ונכנסים לשכר רק אחרי שסימנה ✔. חלון 'מצב המרכזות' עם שליחה ותזכורת לכל מרכזת, וסימון 'אצל המרכזת' ברשימת המורות. גם: עריכה מרוכזת של כמה מורות יחד, והעיפרון פותח רק את השדה שלו",
+ "notes": "תיקון: 'למרכזות' שלח למרכזת קובץ לכל מורה שרשומה במגמה בטבלת המורות – עכשיו רק למורות של החודש (שקיבלו קובץ או הגישו)",
  "auto": true,
- "published": "2026-12-10 14:19",
+ "published": "2026-12-10 15:14",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
