@@ -1,19 +1,19 @@
 {
- "version": "0.2.34",
- "package": "halichot-0.2.34.zip",
+ "version": "0.2.35",
+ "package": "halichot-0.2.35.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.34/halichot-0.2.34.zip.part01",
-   "sha256": "9b0dd069dfcf72f384d959e25e69de8f50f25d6968210e1ec871bd5aa9bda94e"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.35/halichot-0.2.35.zip.part01",
+   "sha256": "3b724fbc269aa974800a20731fe3e541e02bf056152e80e209a7f8ff87b26a8e"
   }
  ],
- "sha256": "9b0dd069dfcf72f384d959e25e69de8f50f25d6968210e1ec871bd5aa9bda94e",
+ "sha256": "3b724fbc269aa974800a20731fe3e541e02bf056152e80e209a7f8ff87b26a8e",
  "targets": [
   "*"
  ],
- "notes": "תיקון: שליחה וקליטה במייל נכשלו לפעמים בהודעה ש-Outlook לא מותקן או לא מחובר, גם כשהוא פתוח ועובד – תוקן. כשמייל נשאר תקוע בדואר היוצא של Outlook – מופיעה אזהרה. מורות: לחיצה על העיפרון פותחת לעריכה רק את השדה הזה; סימון כמה מורות ועדכון שדה אחד לכולן (בתקן, שעת בטלה, מחנכת ועוד)",
+ "notes": "תיקון: לחיצה כפולה על שליחה (או ניסיון / קליטה) שלחה פעמיים – עכשיו הכפתור ננעל אחרי הלחיצה הראשונה, ובקשה שנייה בזמן שהראשונה רצה לא מבוצעת",
  "auto": true,
- "published": "2026-12-09 15:11",
+ "published": "2026-12-10 10:28",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
