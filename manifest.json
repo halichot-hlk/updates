@@ -1,19 +1,19 @@
 {
- "version": "0.2.38",
- "package": "halichot-0.2.38.zip",
+ "version": "0.2.39",
+ "package": "halichot-0.2.39.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.38/halichot-0.2.38.zip.part01",
-   "sha256": "49cf6d884e0ab77cf7be0c38657f1babe9d8abb63f14d4d85870c611fbe5f682"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.39/halichot-0.2.39.zip.part01",
+   "sha256": "a5029179a8c0ed326fb745f091a1d92479725acf87e9a3dae21483d99683f97d"
   }
  ],
- "sha256": "49cf6d884e0ab77cf7be0c38657f1babe9d8abb63f14d4d85870c611fbe5f682",
+ "sha256": "a5029179a8c0ed326fb745f091a1d92479725acf87e9a3dae21483d99683f97d",
  "targets": [
   "*"
  ],
- "notes": "שינוי: בטופס המורה כל שדות הכן/לא הם מתג (ירוק = כן, אפור = לא). 'פעילה' נקראת עכשיו 'מקבלת קובץ במייל' – בטופס, בעריכה המרוכזת ובאקסל (גם העמודה הישנה 'פעילה' מזוהה בייבוא)",
+ "notes": "שינוי: החודש שבוחרים בראש המסך נשמר, וכל הכלי נפתח עליו (גם התצוגה המקדימה של המייל) עד שבוחרים אחר. החצים ליד החודש מצביעים החוצה. המיילים למורות ולמרכזות נשלחים מיושרים לימין",
  "auto": true,
- "published": "2026-12-20 10:19",
+ "published": "2026-12-20 11:33",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
