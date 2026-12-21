@@ -1,19 +1,19 @@
 {
- "version": "0.2.46",
- "package": "halichot-0.2.46.zip",
+ "version": "0.2.47",
+ "package": "halichot-0.2.47.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.46/halichot-0.2.46.zip.part01",
-   "sha256": "faa8f34c4694e4218ac702cb611d972efb6b455eac5cfdba8dde9caf0a5da28f"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.47/halichot-0.2.47.zip.part01",
+   "sha256": "28655f3904eeb220afb0e93661b506bcf275a0dd7ba6c24b09df617855494b86"
   }
  ],
- "sha256": "faa8f34c4694e4218ac702cb611d972efb6b455eac5cfdba8dde9caf0a5da28f",
+ "sha256": "28655f3904eeb220afb0e93661b506bcf275a0dd7ba6c24b09df617855494b86",
  "targets": [
   "*"
  ],
- "notes": "שליחה למרכזות: כשאין למורה מגמה בטבלת המורות, המרכזת נקבעת לפי המגמה שהמורה כתבה בדיווח, ואם אין – לפי הסעיף התקציבי. דיווח של שתי מרכזות נשלח לאחת ואחר כך לשנייה, ונכנס לשכר רק אחרי ששתיהן אישרו. קובץ המורות: שם מגמה עם גרשיים כבר לא משבש את הקובץ באקסל",
+ "notes": "מורה ששלחה כמה קבצים: כל קובץ נשמר בנפרד, נשלח למרכזת של המגמה שלו ונכנס לשכר כשהיא מאשרת. שני קבצים באותו מייל נקלטים שניהם. כשלא ברור אם קובץ הוא נוסף או תיקון - הכלי מציג את שניהם ושואל (בכפתור ממתינים).",
  "auto": true,
- "published": "2026-12-21 13:18",
+ "published": "2026-12-21 16:09",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
