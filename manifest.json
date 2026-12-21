@@ -1,19 +1,19 @@
 {
- "version": "0.2.47",
- "package": "halichot-0.2.47.zip",
+ "version": "0.2.48",
+ "package": "halichot-0.2.48.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.47/halichot-0.2.47.zip.part01",
-   "sha256": "28655f3904eeb220afb0e93661b506bcf275a0dd7ba6c24b09df617855494b86"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.48/halichot-0.2.48.zip.part01",
+   "sha256": "712c034f07134826ada9cb70ce9c25b28fa652973a44a6348e2725dcd5e98622"
   }
  ],
- "sha256": "28655f3904eeb220afb0e93661b506bcf275a0dd7ba6c24b09df617855494b86",
+ "sha256": "712c034f07134826ada9cb70ce9c25b28fa652973a44a6348e2725dcd5e98622",
  "targets": [
   "*"
  ],
- "notes": "מורה ששלחה כמה קבצים: כל קובץ נשמר בנפרד, נשלח למרכזת של המגמה שלו ונכנס לשכר כשהיא מאשרת. שני קבצים באותו מייל נקלטים שניהם. כשלא ברור אם קובץ הוא נוסף או תיקון - הכלי מציג את שניהם ושואל (בכפתור ממתינים).",
+ "notes": "עבומ: מספר שעות נפרד ליג וליד בכרטיס המורה, ומי שעשתה עבומ בשתי הכיתות באותו יום מקבלת את השעות של שתיהן. ייבוא מורות: כשיש למורה כמה שינויים, אפשר לאשר או לבטל כל שינוי בנפרד.",
  "auto": true,
- "published": "2026-12-21 16:09",
+ "published": "2026-12-21 17:18",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
