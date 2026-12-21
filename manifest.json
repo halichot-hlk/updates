@@ -1,19 +1,19 @@
 {
- "version": "0.2.43",
- "package": "halichot-0.2.43.zip",
+ "version": "0.2.44",
+ "package": "halichot-0.2.44.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.43/halichot-0.2.43.zip.part01",
-   "sha256": "91477d6bf6eaa86d6373abfa9b0a0cc30f0eb42f6f040e67788c45d70b37da0e"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.44/halichot-0.2.44.zip.part01",
+   "sha256": "b45ff24387fd367abeadd3d8c5965c7fa2f70130fd1e9821bcd1015311b1fa0a"
   }
  ],
- "sha256": "91477d6bf6eaa86d6373abfa9b0a0cc30f0eb42f6f040e67788c45d70b37da0e",
+ "sha256": "b45ff24387fd367abeadd3d8c5965c7fa2f70130fd1e9821bcd1015311b1fa0a",
  "targets": [
   "*"
  ],
- "notes": "חלונית מורה: כל השורות בטבלה אחת, גם שורה שלא נקלטה מהקובץ (כפי שהמורה כתבה). שורה בעייתית באדום והשדה הבעייתי בולט, בלי הסברים. לחיצה על שורה כזו פותחת עריכה: שורה שלא נקלטה מופיעה עם הערכים שלה, ממלאים את השדה האדום ושומרים – והיא נכנסת לשכר. פח – לא להכניס אותה לשכר",
+ "notes": "דיווח של מורה שיש לה מרכזת נכנס לקובץ השכר רק אחרי שהמרכזת אישרה. שליחה למרכזות: נשלחים גם דיווחים שנקלטו לפני שהוגדרה מרכזת, דיווחים שהמזכירות אישרה, וקבצים שתוקנו בכלי אחרי השליחה. המרכזת מקבלת את הקובץ עם התיקונים, וקובץ ישן שחוזר ממנה לא דורס אותם. קבצים ריקים של מורות שלא שלחו – רק אם מסמנים בחלון האישור. שינוי שם של מגמה מתעדכן גם אצל המורות",
  "auto": true,
- "published": "2026-12-20 16:22",
+ "published": "2026-12-21 11:16",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
