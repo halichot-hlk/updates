@@ -1,19 +1,19 @@
 {
- "version": "0.2.44",
- "package": "halichot-0.2.44.zip",
+ "version": "0.2.45",
+ "package": "halichot-0.2.45.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.44/halichot-0.2.44.zip.part01",
-   "sha256": "b45ff24387fd367abeadd3d8c5965c7fa2f70130fd1e9821bcd1015311b1fa0a"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.45/halichot-0.2.45.zip.part01",
+   "sha256": "42289a5000f03c4ee0e31b0ce323dcdbd3e74e41793b9644a311d165440ce40e"
   }
  ],
- "sha256": "b45ff24387fd367abeadd3d8c5965c7fa2f70130fd1e9821bcd1015311b1fa0a",
+ "sha256": "42289a5000f03c4ee0e31b0ce323dcdbd3e74e41793b9644a311d165440ce40e",
  "targets": [
   "*"
  ],
- "notes": "דיווח של מורה שיש לה מרכזת נכנס לקובץ השכר רק אחרי שהמרכזת אישרה. שליחה למרכזות: נשלחים גם דיווחים שנקלטו לפני שהוגדרה מרכזת, דיווחים שהמזכירות אישרה, וקבצים שתוקנו בכלי אחרי השליחה. המרכזת מקבלת את הקובץ עם התיקונים, וקובץ ישן שחוזר ממנה לא דורס אותם. קבצים ריקים של מורות שלא שלחו – רק אם מסמנים בחלון האישור. שינוי שם של מגמה מתעדכן גם אצל המורות",
+ "notes": "מגמות וסעיפים: אפשר לבחור כמרכזת גם מורה שלא מקבלת קובץ, והיא כבר לא נמחקת בשמירה. כדאי לעבור על המגמות ולוודא שלכולן רשומה מרכזת. פנייה למפתח: כפתור להורדת קובץ בדיקה, בלי שמות או פרטים של מורות",
  "auto": true,
- "published": "2026-12-21 11:16",
+ "published": "2026-12-21 11:48",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
