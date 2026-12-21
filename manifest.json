@@ -1,19 +1,19 @@
 {
- "version": "0.2.45",
- "package": "halichot-0.2.45.zip",
+ "version": "0.2.46",
+ "package": "halichot-0.2.46.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.45/halichot-0.2.45.zip.part01",
-   "sha256": "42289a5000f03c4ee0e31b0ce323dcdbd3e74e41793b9644a311d165440ce40e"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.46/halichot-0.2.46.zip.part01",
+   "sha256": "faa8f34c4694e4218ac702cb611d972efb6b455eac5cfdba8dde9caf0a5da28f"
   }
  ],
- "sha256": "42289a5000f03c4ee0e31b0ce323dcdbd3e74e41793b9644a311d165440ce40e",
+ "sha256": "faa8f34c4694e4218ac702cb611d972efb6b455eac5cfdba8dde9caf0a5da28f",
  "targets": [
   "*"
  ],
- "notes": "מגמות וסעיפים: אפשר לבחור כמרכזת גם מורה שלא מקבלת קובץ, והיא כבר לא נמחקת בשמירה. כדאי לעבור על המגמות ולוודא שלכולן רשומה מרכזת. פנייה למפתח: כפתור להורדת קובץ בדיקה, בלי שמות או פרטים של מורות",
+ "notes": "שליחה למרכזות: כשאין למורה מגמה בטבלת המורות, המרכזת נקבעת לפי המגמה שהמורה כתבה בדיווח, ואם אין – לפי הסעיף התקציבי. דיווח של שתי מרכזות נשלח לאחת ואחר כך לשנייה, ונכנס לשכר רק אחרי ששתיהן אישרו. קובץ המורות: שם מגמה עם גרשיים כבר לא משבש את הקובץ באקסל",
  "auto": true,
- "published": "2026-12-21 11:48",
+ "published": "2026-12-21 13:18",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
