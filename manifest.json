@@ -1,19 +1,19 @@
 {
- "version": "0.2.50",
- "package": "halichot-0.2.50.zip",
+ "version": "0.2.51",
+ "package": "halichot-0.2.51.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.50/halichot-0.2.50.zip.part01",
-   "sha256": "cd56ad8449a30a9954519f0fa3d6e727f59fe3d93ec822951680aad014701a1c"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.51/halichot-0.2.51.zip.part01",
+   "sha256": "a082d783439f13ff2302bc7ed79c550aaacf331ad0a36a16adac4c2e2085e95d"
   }
  ],
- "sha256": "cd56ad8449a30a9954519f0fa3d6e727f59fe3d93ec822951680aad014701a1c",
+ "sha256": "a082d783439f13ff2302bc7ed79c550aaacf331ad0a36a16adac4c2e2085e95d",
  "targets": [
   "*"
  ],
- "notes": "תזכורת למורות: בחלון מופיעות רק מורות שקיבלו קובץ ועוד לא הגישו. מי שאצל המרכזת, מי שהשעות שלה הוקלדו ביד ומי שהגיעה בקובץ של מגמה כבר לא מופיעות ולא מקבלות תזכורת. המספר למטה הוא מי שבאמת תקבל.",
+ "notes": "נוסח המייל: לתזכורת יש נוסח קבוע משלה (הגדרות, המייל למורות) – כדאי לעבור עליו פעם אחת. בכל שליחה למורות, תזכורת, ניסיון ושליחה למרכזות רואים לפני השליחה את המייל שיישלח ואפשר לערוך אותו לאותה שליחה בלבד. בשליחה למרכזות רואים גם אילו קבצים יישלחו לכל אחת.",
  "auto": true,
- "published": "2026-12-22 16:42",
+ "published": "2026-12-22 16:55",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
