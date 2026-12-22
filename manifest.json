@@ -1,19 +1,19 @@
 {
- "version": "0.2.48",
- "package": "halichot-0.2.48.zip",
+ "version": "0.2.49",
+ "package": "halichot-0.2.49.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.48/halichot-0.2.48.zip.part01",
-   "sha256": "712c034f07134826ada9cb70ce9c25b28fa652973a44a6348e2725dcd5e98622"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.49/halichot-0.2.49.zip.part01",
+   "sha256": "2e8ea69678357b65dd876d698b26a709442ae13dc7dd728cdd741af39d9ab9fc"
   }
  ],
- "sha256": "712c034f07134826ada9cb70ce9c25b28fa652973a44a6348e2725dcd5e98622",
+ "sha256": "2e8ea69678357b65dd876d698b26a709442ae13dc7dd728cdd741af39d9ab9fc",
  "targets": [
   "*"
  ],
- "notes": "עבומ: מספר שעות נפרד ליג וליד בכרטיס המורה, ומי שעשתה עבומ בשתי הכיתות באותו יום מקבלת את השעות של שתיהן. ייבוא מורות: כשיש למורה כמה שינויים, אפשר לאשר או לבטל כל שינוי בנפרד.",
+ "notes": "מסך החודש: לחיצה על מספר (למשל 3 עוד לא קיבלו) מציגה ברשימה בדיוק את המורות האלה, עם איקס לביטול. סינונים חדשים: לא קיבלו קובץ, בלי מייל. גם מורה שעוד לא נשלח לה קובץ מופיעה ברשימה.",
  "auto": true,
- "published": "2026-12-21 17:18",
+ "published": "2026-12-22 13:28",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
