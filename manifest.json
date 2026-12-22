@@ -1,19 +1,19 @@
 {
- "version": "0.2.49",
- "package": "halichot-0.2.49.zip",
+ "version": "0.2.50",
+ "package": "halichot-0.2.50.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.49/halichot-0.2.49.zip.part01",
-   "sha256": "2e8ea69678357b65dd876d698b26a709442ae13dc7dd728cdd741af39d9ab9fc"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.50/halichot-0.2.50.zip.part01",
+   "sha256": "cd56ad8449a30a9954519f0fa3d6e727f59fe3d93ec822951680aad014701a1c"
   }
  ],
- "sha256": "2e8ea69678357b65dd876d698b26a709442ae13dc7dd728cdd741af39d9ab9fc",
+ "sha256": "cd56ad8449a30a9954519f0fa3d6e727f59fe3d93ec822951680aad014701a1c",
  "targets": [
   "*"
  ],
- "notes": "מסך החודש: לחיצה על מספר (למשל 3 עוד לא קיבלו) מציגה ברשימה בדיוק את המורות האלה, עם איקס לביטול. סינונים חדשים: לא קיבלו קובץ, בלי מייל. גם מורה שעוד לא נשלח לה קובץ מופיעה ברשימה.",
+ "notes": "תזכורת למורות: בחלון מופיעות רק מורות שקיבלו קובץ ועוד לא הגישו. מי שאצל המרכזת, מי שהשעות שלה הוקלדו ביד ומי שהגיעה בקובץ של מגמה כבר לא מופיעות ולא מקבלות תזכורת. המספר למטה הוא מי שבאמת תקבל.",
  "auto": true,
- "published": "2026-12-22 13:28",
+ "published": "2026-12-22 16:42",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
