@@ -1,19 +1,19 @@
 {
- "version": "0.2.52",
- "package": "halichot-0.2.52.zip",
+ "version": "0.2.53",
+ "package": "halichot-0.2.53.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.52/halichot-0.2.52.zip.part01",
-   "sha256": "1a1cce96f0f951de9fad91c8871c139b47c434ab5ba4891c25f95d9d56d8c25e"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.53/halichot-0.2.53.zip.part01",
+   "sha256": "5129abb378f48599b8a7000e302bf17efbd6f332dbcdee359c81006099b5a24f"
   }
  ],
- "sha256": "1a1cce96f0f951de9fad91c8871c139b47c434ab5ba4891c25f95d9d56d8c25e",
+ "sha256": "5129abb378f48599b8a7000e302bf17efbd6f332dbcdee359c81006099b5a24f",
  "targets": [
   "*"
  ],
- "notes": "קובץ שהגיע במייל ולא נקרא מופיע ברשימה עם הסיבה ולא נעלם; מחיקת קובץ של מורה; עמודת הערות בשורות המורה; הוספת כמה שורות בשמירה אחת; אחרי תיקון נשארים באותו מקום במסך הבדיקות; כפתור לתיקיית הקבצים שהגיעו",
+ "notes": "רואים ומתקנים את השורות וההערות גם כשהקובץ אצל המרכזת; תיקון מגמה לכל השורות בבת אחת, והקובץ עובר למרכזת הנכונה; קובץ ישן שחוזר מהמרכזת הקודמת לא דורס את התיקון",
  "auto": true,
- "published": "2026-12-24 12:16",
+ "published": "2026-12-24 17:18",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
