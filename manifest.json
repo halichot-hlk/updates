@@ -1,19 +1,19 @@
 {
- "version": "0.2.51",
- "package": "halichot-0.2.51.zip",
+ "version": "0.2.52",
+ "package": "halichot-0.2.52.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.51/halichot-0.2.51.zip.part01",
-   "sha256": "a082d783439f13ff2302bc7ed79c550aaacf331ad0a36a16adac4c2e2085e95d"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.52/halichot-0.2.52.zip.part01",
+   "sha256": "1a1cce96f0f951de9fad91c8871c139b47c434ab5ba4891c25f95d9d56d8c25e"
   }
  ],
- "sha256": "a082d783439f13ff2302bc7ed79c550aaacf331ad0a36a16adac4c2e2085e95d",
+ "sha256": "1a1cce96f0f951de9fad91c8871c139b47c434ab5ba4891c25f95d9d56d8c25e",
  "targets": [
   "*"
  ],
- "notes": "נוסח המייל: לתזכורת יש נוסח קבוע משלה (הגדרות, המייל למורות) – כדאי לעבור עליו פעם אחת. בכל שליחה למורות, תזכורת, ניסיון ושליחה למרכזות רואים לפני השליחה את המייל שיישלח ואפשר לערוך אותו לאותה שליחה בלבד. בשליחה למרכזות רואים גם אילו קבצים יישלחו לכל אחת.",
+ "notes": "קובץ שהגיע במייל ולא נקרא מופיע ברשימה עם הסיבה ולא נעלם; מחיקת קובץ של מורה; עמודת הערות בשורות המורה; הוספת כמה שורות בשמירה אחת; אחרי תיקון נשארים באותו מקום במסך הבדיקות; כפתור לתיקיית הקבצים שהגיעו",
  "auto": true,
- "published": "2026-12-22 16:55",
+ "published": "2026-12-24 12:16",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
