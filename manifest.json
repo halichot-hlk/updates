@@ -1,19 +1,19 @@
 {
- "version": "0.2.56",
- "package": "halichot-0.2.56.zip",
+ "version": "0.2.57",
+ "package": "halichot-0.2.57.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.56/halichot-0.2.56.zip.part01",
-   "sha256": "59bdcb6c7852a97c670acbf8ecfa5fce77aa3ab5caacbaa5f64a21264d86e4e4"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.57/halichot-0.2.57.zip.part01",
+   "sha256": "760f66cfb697ac279e887ffc00bcdd138608cc946522cee620e420671e7fd56b"
   }
  ],
- "sha256": "59bdcb6c7852a97c670acbf8ecfa5fce77aa3ab5caacbaa5f64a21264d86e4e4",
+ "sha256": "760f66cfb697ac279e887ffc00bcdd138608cc946522cee620e420671e7fd56b",
  "targets": [
   "*"
  ],
- "notes": "חדש: חלון מיילים לבדיקה בקוביית הקליטה - מיילים שלא הגיעו למורה או למרכזת (עם תיקון הכתובת ושליחה שוב), תשובות בלי קובץ, וקבצים שלא נקראו. נקלטים גם קבצים מדואר הזבל, קבצים מאוחרים של החודש הקודם, וקבצים שחולקו ביד וחזרו במייל.",
+ "notes": "תיקונים: קובץ פגום אחד לא עוצר שליחה למרכזות או קליטה, ואין שליחה כפולה. לפני יצירת קובץ לשכר מופיעות המורות שהמרכזת עוד לא אישרה. אותו שיעור שדווח בשני חודשים לא משולם פעמיים. דיווח שהמרכזת שלו הוסרה עובר להחלטה בחלון הממתינים. קובץ שאושר וחזר שוב בלי סימון נשאר מאושר.",
  "auto": true,
- "published": "2026-12-28 11:59",
+ "published": "2026-12-28 12:17",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
