@@ -1,19 +1,19 @@
 {
- "version": "0.2.54",
- "package": "halichot-0.2.54.zip",
+ "version": "0.2.55",
+ "package": "halichot-0.2.55.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.54/halichot-0.2.54.zip.part01",
-   "sha256": "93400a18f8f535748742db5dc791e4126ce12646f26eafead1d1841812094076"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.55/halichot-0.2.55.zip.part01",
+   "sha256": "3f88670dfa172bf014ff63f7f67f5e6ae2c7742187cde13f59812f5aec08d834"
   }
  ],
- "sha256": "93400a18f8f535748742db5dc791e4126ce12646f26eafead1d1841812094076",
+ "sha256": "3f88670dfa172bf014ff63f7f67f5e6ae2c7742187cde13f59812f5aec08d834",
  "targets": [
   "*"
  ],
- "notes": "במסך החודש רואים איפה נמצא כל קובץ של כל מורה, עם סינון לפי מצב; בחלונית המורה – שורה אחת לכל קובץ, היסטוריה בלחיצה ופתיחת הקובץ מכל שלב",
+ "notes": "כל שורה שיורדת מדיווח של מורה מוצגת עם הסיבה, עם סינון של שורות שהוסרו; לפני אישור רואים אילו שורות יימחקו; קובץ ישן שחזר מהמרכזת לא דורס דיווח חדש; מורה עם שתי מרכזות נכנסת לשכר רק אחרי ששתיהן אישרו; אחרי איפוס החודש אפשר לקלוט שוב מהמייל",
  "auto": true,
- "published": "2026-12-24 18:02",
+ "published": "2026-12-28 11:21",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
