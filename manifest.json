@@ -1,19 +1,19 @@
 {
- "version": "0.2.55",
- "package": "halichot-0.2.55.zip",
+ "version": "0.2.56",
+ "package": "halichot-0.2.56.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.55/halichot-0.2.55.zip.part01",
-   "sha256": "3f88670dfa172bf014ff63f7f67f5e6ae2c7742187cde13f59812f5aec08d834"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.56/halichot-0.2.56.zip.part01",
+   "sha256": "59bdcb6c7852a97c670acbf8ecfa5fce77aa3ab5caacbaa5f64a21264d86e4e4"
   }
  ],
- "sha256": "3f88670dfa172bf014ff63f7f67f5e6ae2c7742187cde13f59812f5aec08d834",
+ "sha256": "59bdcb6c7852a97c670acbf8ecfa5fce77aa3ab5caacbaa5f64a21264d86e4e4",
  "targets": [
   "*"
  ],
- "notes": "כל שורה שיורדת מדיווח של מורה מוצגת עם הסיבה, עם סינון של שורות שהוסרו; לפני אישור רואים אילו שורות יימחקו; קובץ ישן שחזר מהמרכזת לא דורס דיווח חדש; מורה עם שתי מרכזות נכנסת לשכר רק אחרי ששתיהן אישרו; אחרי איפוס החודש אפשר לקלוט שוב מהמייל",
+ "notes": "חדש: חלון מיילים לבדיקה בקוביית הקליטה - מיילים שלא הגיעו למורה או למרכזת (עם תיקון הכתובת ושליחה שוב), תשובות בלי קובץ, וקבצים שלא נקראו. נקלטים גם קבצים מדואר הזבל, קבצים מאוחרים של החודש הקודם, וקבצים שחולקו ביד וחזרו במייל.",
  "auto": true,
- "published": "2026-12-28 11:21",
+ "published": "2026-12-28 11:59",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
