@@ -1,19 +1,19 @@
 {
- "version": "0.2.57",
- "package": "halichot-0.2.57.zip",
+ "version": "0.2.58",
+ "package": "halichot-0.2.58.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.57/halichot-0.2.57.zip.part01",
-   "sha256": "760f66cfb697ac279e887ffc00bcdd138608cc946522cee620e420671e7fd56b"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.58/halichot-0.2.58.zip.part01",
+   "sha256": "50e008bbf8144524713c513c5f6acad293e540112e83dd2b3332f277b15ed311"
   }
  ],
- "sha256": "760f66cfb697ac279e887ffc00bcdd138608cc946522cee620e420671e7fd56b",
+ "sha256": "50e008bbf8144524713c513c5f6acad293e540112e83dd2b3332f277b15ed311",
  "targets": [
   "*"
  ],
- "notes": "תיקונים: קובץ פגום אחד לא עוצר שליחה למרכזות או קליטה, ואין שליחה כפולה. לפני יצירת קובץ לשכר מופיעות המורות שהמרכזת עוד לא אישרה. אותו שיעור שדווח בשני חודשים לא משולם פעמיים. דיווח שהמרכזת שלו הוסרה עובר להחלטה בחלון הממתינים. קובץ שאושר וחזר שוב בלי סימון נשאר מאושר.",
+ "notes": "מסך החודש והחלונית של המורה נפתחים הרבה יותר מהר. תוקן: שורה שסומנה כטופלה אחרי שהקובץ נשלח למרכזת לא עוצרת יותר את הקובץ המאושר שחזר ממנה.",
  "auto": true,
- "published": "2026-12-28 12:17",
+ "published": "2026-12-28 12:52",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
