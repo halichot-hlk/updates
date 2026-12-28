@@ -1,19 +1,19 @@
 {
- "version": "0.2.58",
- "package": "halichot-0.2.58.zip",
+ "version": "0.2.59",
+ "package": "halichot-0.2.59.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.58/halichot-0.2.58.zip.part01",
-   "sha256": "50e008bbf8144524713c513c5f6acad293e540112e83dd2b3332f277b15ed311"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.59/halichot-0.2.59.zip.part01",
+   "sha256": "c3ddd6e9dada33ffb571d336b739ac00245d5d263d3263bd04195170c9296e43"
   }
  ],
- "sha256": "50e008bbf8144524713c513c5f6acad293e540112e83dd2b3332f277b15ed311",
+ "sha256": "c3ddd6e9dada33ffb571d336b739ac00245d5d263d3263bd04195170c9296e43",
  "targets": [
   "*"
  ],
- "notes": "מסך החודש והחלונית של המורה נפתחים הרבה יותר מהר. תוקן: שורה שסומנה כטופלה אחרי שהקובץ נשלח למרכזת לא עוצרת יותר את הקובץ המאושר שחזר ממנה.",
+ "notes": "אפשר לקלוט גם קובץ שהוא לא הקובץ המקורי, מהמייל או מהמחשב: בוחרים מורה, מסמנים שורות, ומחליטים אם לשלוח למרכזת או להכניס לשכר. אפשר להעלות הרבה קבצים ביחד, וקובץ שכבר נכנס לשכר לא נקלט שוב. תוקן: קובץ מקורי שנשמר בפורמט אחר של אקסל, או ששם הגיליון בו השתנה, מזוהה עכשיו לבד.",
  "auto": true,
- "published": "2026-12-28 12:52",
+ "published": "2026-12-28 13:16",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
