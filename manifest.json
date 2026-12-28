@@ -1,19 +1,19 @@
 {
- "version": "0.2.60",
- "package": "halichot-0.2.60.zip",
+ "version": "0.2.61",
+ "package": "halichot-0.2.61.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.60/halichot-0.2.60.zip.part01",
-   "sha256": "c16bde57e896c77fa295b20c49e07a9bf8b33307f486cdc9e3225edb5359a1f1"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.61/halichot-0.2.61.zip.part01",
+   "sha256": "5baaeffc483db206d0d760c14e3f03fc462ff5720fd1addf4054aa6e5e4cc212"
   }
  ],
- "sha256": "c16bde57e896c77fa295b20c49e07a9bf8b33307f486cdc9e3225edb5359a1f1",
+ "sha256": "5baaeffc483db206d0d760c14e3f03fc462ff5720fd1addf4054aa6e5e4cc212",
  "targets": [
   "*"
  ],
- "notes": "אפשרות לעבודה משותפת מכונן הרשת: אחת עורכת והשאר רואות, עם משתמשות והרשאות. מפעילים במסך משתמשות. מי שלא מפעילה ממשיכה כרגיל",
+ "notes": "במסך משתמשות: בחירת התיקייה המשותפת בסייר של Windows, והוספת משתמשות מיד אחרי החיבור",
  "auto": true,
- "published": "2026-12-28 14:56",
+ "published": "2026-12-28 15:08",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
