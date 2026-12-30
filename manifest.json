@@ -1,19 +1,19 @@
 {
- "version": "0.2.62",
- "package": "halichot-0.2.62.zip",
+ "version": "0.2.63",
+ "package": "halichot-0.2.63.zip",
  "parts": [
   {
-   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.62/halichot-0.2.62.zip.part01",
-   "sha256": "1d8caf8f049d6ce9c916e1037ce30c95d4cadc4465a99065fb65bc35904f6535"
+   "url": "https://raw.githubusercontent.com/halichot-hlk/updates/main/releases/0.2.63/halichot-0.2.63.zip.part01",
+   "sha256": "d2c4afc6eb1553049e7bb611e64c630ff7b4d0d1f43e705655cdb93ebb183f4e"
   }
  ],
- "sha256": "1d8caf8f049d6ce9c916e1037ce30c95d4cadc4465a99065fb65bc35904f6535",
+ "sha256": "d2c4afc6eb1553049e7bb611e64c630ff7b4d0d1f43e705655cdb93ebb183f4e",
  "targets": [
   "*"
  ],
- "notes": "מסך חדש 'מה הגיע': כל מייל וקובץ שהגיעו, האם נקלטו ולמה לא, עם כפתור לטיפול. הקליטה מוצאת גם מיילים שהועברו לתיקייה אחרת ב-Outlook",
+ "notes": "דוח שכר לפי מרכזות: במסך קובץ השכר נוסף כפתור 'לפי מרכזות'. בוחרים מרכזת אחת, כמה או כולן, סיכום או פירוט כל שיעור, ומורידים לאקסל – קובץ אחד עם גיליון לכל מרכזת, או קובץ נפרד לכל מרכזת.",
  "auto": true,
- "published": "2026-12-29 15:11",
+ "published": "2026-12-30 16:15",
  "requirements_sha256": "42c7939844d2ba53dec900844a9c3a4e614032e1fb79e931c44b0d6dbe0babcb",
  "wheels": false
 }
